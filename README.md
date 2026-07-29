@@ -42,12 +42,15 @@ Saeid-Bahrami/ (Profile Anchor & Reproducibility Hub)
 │
 ├── 📂 Archetypes/       # THE DELIVERABLES: Micro-Projects & Live Deployments
 │   │
-│   ├──  Project_1_HVAC_Surrogate/    # Archetype: Neural surrogate for building energy MPC
-│   │   ├── weights/                  # Pre-trained lightweight checkpoints (.npy / .pt)
-│   │   ├── main_inference.py         # Lightweight script calling SciML-Thermal-Core
-│   │   └── index.html                # <py-script> integration for LIVE browser execution
+│   ├──  HVAC_Surrogate_Project/    # Archetype: Neural surrogate for building energy MPC
+│   │   ├── app.py                    # Server-Side Inference: FastAPI REST endpoint for real-time FNO evaluation
+│   │   ├── Dockerfile                # Cloud Deployment: CPU-optimized Docker container (Render / Cloud-native)
+│   │   ├── requirements.txt          # Production dependencies (FastAPI, Uvicorn, PyTorch CPU, NumPy)
+│   │   ├── weights_real_v2.npz       # Pre-trained lightweight Fourier Neural Operator (FNO) weights
+│   │   ├── README.md                 # Architecture documentation & Live API Endpoint link
+│   │   
 │   │
-│   └──  Project_2_Digital_Twin/      # Archetype: Sensor fusion & data assimilation framework
+│   └──  Digital_Twin_Project/      # Archetype: Sensor fusion & data assimilation framework
 │       └── ...
 │
 └── ...

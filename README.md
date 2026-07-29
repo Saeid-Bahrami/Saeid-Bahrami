@@ -35,10 +35,10 @@ To overcome the "technical debt" often found in academic codebases, my repositor
 Saeid-Bahrami/ (Profile Anchor & Reproducibility Hub)
 │
 ├── ⚙️ SciML-Thermal-Core/            # THE ENGINE: Single Source of Truth
-│   ├── sciml_core.solvers/           # Vectorized NumPy baseline physics solvers
-│   ├── sciml_core.neural_ops/        # Barebone architectures (FNO, DeepONet)
-│   ├── sciml_core.mpc_controller/    # Model Predictive Control (MPC) optimization loop
-│   └── sciml_core.pyodide_bridge/    # WASM serialization for Web UI rendering
+│   └── README.md 
+│   
+│   
+│   
 │
 ├── 📂 Archetypes/       # THE DELIVERABLES: Micro-Projects & Live Deployments
 │   │
@@ -47,7 +47,7 @@ Saeid-Bahrami/ (Profile Anchor & Reproducibility Hub)
 │   │   ├── Dockerfile                # Cloud Deployment: CPU-optimized Docker container (Render / Cloud-native)
 │   │   ├── requirements.txt          # Production dependencies (FastAPI, Uvicorn, PyTorch CPU, NumPy)
 │   │   ├── weights_real_v2.npz       # Pre-trained lightweight Fourier Neural Operator (FNO) weights
-│   │   ├── README.md                 # Architecture documentation & Live API Endpoint link
+│   │   └── README.md                 # Architecture documentation & Live API Endpoint link
 │   │   
 │   │
 │   └──  Digital_Twin_Project/      # Archetype: Sensor fusion & data assimilation framework

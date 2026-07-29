@@ -37,9 +37,6 @@ Saeid-Bahrami/ (Profile Anchor & Reproducibility Hub)
 ├── ⚙️ SciML-Thermal-Core/            # THE ENGINE: Single Source of Truth
 │   └── README.md 
 │   
-│   
-│   
-│
 ├── 📂 Archetypes/       # THE DELIVERABLES: Micro-Projects & Live Deployments
 │   │
 │   ├──  HVAC_Surrogate_Project/    # Archetype: Neural surrogate for building energy MPC

@@ -34,14 +34,15 @@ To overcome the "technical debt" often found in academic codebases, my repositor
 ```text
 Saeid-Bahrami/ (Profile Anchor & Reproducibility Hub)
 │
-├── ⚙️ SciML-Thermal-Core/            # THE ENGINE: Single Source of Truth
+├── ⚙️ SciML-Thermo-Fluid/            # THE ENGINE: Single Source of Truth
+│   ├── generate_parametric_cfd.py 
 │   └── README.md 
 │   
 ├── 📂 Archetypes/       # THE DELIVERABLES: Micro-Projects & Live Deployments
 │   │
 │   ├──  HVAC_Surrogate_Project/    # Archetype: Neural surrogate for building energy MPC
-│   │   ├── app.py                    # Server-Side Inference: FastAPI REST endpoint for real-time FNO evaluation
-│   │   ├── Dockerfile                # Cloud Deployment: CPU-optimized Docker container (Render / Cloud-native)
+│   │   ├── app.py         # Server-Side Inference: FastAPI REST endpoint for real-time FNO evaluation
+│   │   ├── Dockerfile      # Cloud Deployment: CPU-optimized Docker container (Render / Cloud-native)
 │   │   ├── requirements.txt          # Production dependencies (FastAPI, Uvicorn, PyTorch CPU, NumPy)
 │   │   ├── weights_real_v2.npz       # Pre-trained lightweight Fourier Neural Operator (FNO) weights
 │   │   └── README.md                 # Architecture documentation & Live API Endpoint link

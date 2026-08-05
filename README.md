@@ -18,6 +18,11 @@
 </div>
 My research connects Computational Fluid Dynamics (CFD) with Scientific Machine Learning (SciML). I build fast, AI-based surrogate models (such as Fourier Neural Operator). These models are designed for Model Predictive Control (MPC) and energy-saving systems.
 
+> **The Challenge & The Solution**
+> Traditional CFD solvers are highly accurate but too slow for real-time decisions. To save energy, a smart MPC (Model Predictive Control) system must predict dozens of future HVAC scenarios in a fraction of a second to find the best setting. 
+> 
+> By replacing the traditional solver with a **Fourier Neural Operator (FNO)**, I reduced the CFD simulation time from hours to milliseconds. This extreme speed turns the AI into a perfect "brain" for real-time smart building control.
+
 To make my research easy to reproduce, I turn complex AI models into lightweight, web-based tools. Anyone can test these models directly in their web browser without installing any software or needing a powerful computer.
 
 ---

@@ -13,22 +13,26 @@
 
 </div>
 
-### Scientific Machine Learning (SciML) & Applied Physics
-
+<div align="center"> 
+  <h3>Scientific Machine Learning (SciML) & Applied Physics</h3>
+</div>
 My research connects Computational Fluid Dynamics (CFD) with Scientific Machine Learning (SciML). I build fast, AI-based surrogate models (such as Neural Operators and PINNs). These models are designed for Model Predictive Control (MPC) and energy-saving systems.
 
 To make my research easy to reproduce, I turn complex AI models into lightweight, web-based tools. Anyone can test these models directly in their web browser without installing any software or needing a powerful computer.
 
 ---
 
+
 ### Core Credentials
+ 
 * **CFD Researcher** @ BSC (Barcelona Supercomputing Center)
 * **M.Sc. Fluid Mechanics** (Grenoble INP)
 * **Inventor** (US Patent 11,124,953: Thermal/Fluid Systems)
 
 ---
 
-### Clean & Modular Software Architecture
+ 
+  ### Clean & Modular Software Architecture
 
 Academic code can often be difficult to read and reuse. To solve this, I keep my code highly organized. I separate the complex mathematical equations from the web deployment files. This makes the software easy to understand, scale, and use for future research:
 ```text
@@ -62,8 +66,9 @@ Zero-Install Testing: I connect Python code with cloud microservices (FastAPI). 
   <h3>📬 Academic Collaborations & Full-Time Research Roles</h3>
   </div>
   <div>
-  <p>My objective is to bridge advanced Computational Fluid Dynamics with strong engineering intuition, delivering creative and reproducible solutions for complex physical challenges.</p>
- <p> I am actively open to full-time academic research positions and collaborative roles within high-impact grant projects.</p>
+  <p>My objective is to bridge advanced Computational Fluid Dynamics with strong engineering intuition, delivering creative and reproducible solutions for complex physical challenges.
+    
+ I am actively open to full-time academic research positions and collaborative roles within high-impact grant projects.</p>
 </div>
     <div align="center">
   <p>

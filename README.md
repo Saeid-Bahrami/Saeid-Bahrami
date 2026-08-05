@@ -13,10 +13,11 @@
 
 </div>
 
-### Scientific Machine Learning (SciML) & Deployable Physics
-I bridge the gap between advanced Computational Fluid Dynamics (CFD) and Scientific Machine Learning. My primary focus is developing **hardware-agnostic surrogate models** (Neural Operators, PINNs) optimized for **Model Predictive Control (MPC)** and energy transition applications. 
+### Scientific Machine Learning (SciML) & Applied Physics
 
-Driven by reproducible science, I engineer pure-Python inference pipelines that transform state-of-the-art literature into lightweight, vectorized solvers capable of executing *live* directly in the browser via Pyodide.
+My research connects Computational Fluid Dynamics (CFD) with Scientific Machine Learning (SciML). I build fast, AI-based surrogate models (such as Neural Operators and PINNs). These models are designed for Model Predictive Control (MPC) and energy-saving systems.
+
+To make my research easy to reproduce, I turn complex AI models into lightweight, web-based tools. Anyone can test these models directly in their web browser without installing any software or needing a powerful computer.
 
 ---
 
@@ -27,10 +28,9 @@ Driven by reproducible science, I engineer pure-Python inference pipelines that 
 
 ---
 
-### Software Architecture & DRY Principles
+### Clean & Modular Software Architecture
 
-To overcome the "technical debt" often found in academic codebases, my repositories strictly adhere to a decoupled architecture. I separate the core mathematical engines from project-specific deliverables, ensuring scalable, production-grade research software:
-
+Academic code can often be difficult to read and reuse. To solve this, I keep my code highly organized. I separate the complex mathematical equations from the web deployment files. This makes the software easy to understand, scale, and use for future research:
 ```text
 Saeid-Bahrami/ (Profile Anchor & Reproducibility Hub)
 │
@@ -41,32 +41,32 @@ Saeid-Bahrami/ (Profile Anchor & Reproducibility Hub)
 ├── 📂 Archetypes/       # THE DELIVERABLES: Micro-Projects & Live Deployments
 │   │
 │   ├──  HVAC_Surrogate_Project/    # Archetype: Neural surrogate for building energy MPC
-│   │   ├── app.py         # Server-Side Inference: FastAPI REST endpoint for real-time FNO evaluation
-│   │   ├── Dockerfile      # Cloud Deployment: CPU-optimized Docker container (Render / Cloud-native)
-│   │   ├── requirements.txt          # Production dependencies (FastAPI, Uvicorn, PyTorch CPU, NumPy)
-│   │   ├── weights_real_v2.npz       # Pre-trained lightweight Fourier Neural Operator (FNO) weights
-│   │   └── README.md                 # Architecture documentation & Live API Endpoint link
+│   │   ├── app.py                  # Server-Side Inference: FastAPI REST endpoint 
+│   │   ├── Dockerfile              # Cloud Deployment: CPU-optimized Docker container
+│   │   ├── requirements.txt        # Production dependencies 
+│   │   ├── weights_real_v2.npz     # Pre-trained lightweight FNO weights
+│   │   └── README.md               # Architecture documentation & Live API link
 │   │   
-│   │
 │   └──  Digital_Twin_Project/      # Archetype: Sensor fusion & data assimilation framework
 │       └── ...
 │
 └── ...
 ```
-Hardware-Agnostic Inference: Heavy training is decoupled. The archetype repositories rely on pre-trained weights and dense NumPy vectorization to perform lightning-fast inference, proving architectural viability without requiring HPC access.
+Fast CPU Inference: Heavy model training is done separately. The final web projects use pre-trained weights to make fast predictions on standard CPUs. You do not need expensive GPUs or supercomputers to test the results.
 
-Zero-Install Reproducibility: By bridging Python algorithms with WebAssembly (Pyodide), physical simulations and neural network inferences can be evaluated instantly by researchers and reviewers globally, directly in their browsers.
+Zero-Install Testing: I connect Python code with cloud microservices (FastAPI). This means researchers and reviewers anywhere in the world can run my fluid simulations instantly in their web browsers.
 
 ---
 
 <div align="center">
   <h3>📬 Academic Collaborations & Full-Time Research Roles</h3>
+  </div>
+  <div>
   <p>My objective is to bridge advanced Computational Fluid Dynamics with strong engineering intuition, delivering creative and reproducible solutions for complex physical challenges.</p>
  <p> I am actively open to full-time academic research positions and collaborative roles within high-impact grant projects.</p>
+</div>
+    <div align="center">
   <p>
-   • <a href="https://saeidbahrami.com"><b> Explore My CFD Portfolio & Lab </b></a> 
-    </p>
-  <p>
-   • <a href="mailto:mail@saeidbahrami.com"><b> Email Me </b></a>  
+   • <a href="https://saeidbahrami.com"><b> Explore My CFD Portfolio & Lab </b></a> • <a href="mailto:mail@saeidbahrami.com"><b> Email Me </b></a>  
   </p>
 </div>

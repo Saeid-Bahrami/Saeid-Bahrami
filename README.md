@@ -16,7 +16,7 @@
 <div align="center"> 
   <h3>Scientific Machine Learning (SciML) & Applied Physics</h3>
 </div>
-My research connects Computational Fluid Dynamics (CFD) with Scientific Machine Learning (SciML). I build fast, AI-based surrogate models (such as Neural Operators and PINNs). These models are designed for Model Predictive Control (MPC) and energy-saving systems.
+My research connects Computational Fluid Dynamics (CFD) with Scientific Machine Learning (SciML). I build fast, AI-based surrogate models (such as Fourier Neural Operator). These models are designed for Model Predictive Control (MPC) and energy-saving systems.
 
 To make my research easy to reproduce, I turn complex AI models into lightweight, web-based tools. Anyone can test these models directly in their web browser without installing any software or needing a powerful computer.
 

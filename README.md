@@ -48,7 +48,7 @@ Both the neural surrogate and classical numerical benchmarks are available as ze
 To keep numerical experiments maintainable and reproducible, data generation, diagnostics, and model training are decoupled from web inference deployment:
 
 ```text
-[github.com/Saeid-Bahrami/](https://github.com/Saeid-Bahrami/)
+github.com/Saeid-Bahrami/
 ├── SciML-Thermo-Fluid/                 # Numerical Solvers, Diagnostics & FNO Training Pipeline
 │   ├── generate_parametric_cfd.py      # Vectorized 2D Navier-Stokes/energy solver & LHS dataset generator
 │   ├── train_fno.py                    # PyTorch FNO-2D training script & NumPy weight exporter

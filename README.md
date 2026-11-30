@@ -17,52 +17,55 @@
   <h3>Scientific Machine Learning (SciML), Neural Operators & Thermo-Fluid Physics</h3>
 </div>
 
-My research bridges Computational Fluid Dynamics (CFD) and Scientific Machine Learning (SciML), focusing on operator learning architectures—such as **Fourier Neural Operators (FNO)**—to deliver **orders-of-magnitude faster surrogate inference for coupled fluid-thermal analysis**.
+My work sits at the intersection of Computational Fluid Dynamics (CFD) and Scientific Machine Learning (SciML), focusing on neural operator architectures—such as **Fourier Neural Operators (FNO)**—for fast, physics-aware surrogate modeling of coupled fluid-thermal systems.
 
 <br />
 
 > **The Challenge & The Approach**
 >
-> High-fidelity numerical PDE solvers provide rigorous physical accuracy, yet remain computationally prohibitive for multi-query parametric sweeps, inverse design, and rapid sensitivity analysis.
+> High-fidelity numerical PDE solvers provide rigorous physical accuracy, yet remain computationally expensive for multi-query parametric sweeps, inverse design, and rapid sensitivity analysis.
 >
-> By pairing a reproducible, vectorized finite-difference Navier-Stokes/energy solver with a **2D Fourier Neural Operator (FNO)** surrogate, this workflow enables **orders-of-magnitude faster surrogate inference for coupled fluid-thermal analysis**—predicting steady-state velocity and temperature fields across varying boundary conditions directly in a lightweight CPU environment.
+> By pairing a vectorized finite-difference Navier–Stokes/energy solver with a **2D Fourier Neural Operator (FNO)** surrogate, this workflow achieves **orders-of-magnitude faster surrogate inference for coupled fluid-thermal analysis**—predicting steady-state velocity and temperature fields across varying boundary conditions in a lightweight CPU environment.
 
-To ensure transparency and reproducibility, both the neural surrogate and classical numerical benchmarks are exposed as zero-install interactive web tools:
-* **Neural Surrogate Lab (FNO-2D):** [saeidbahrami.com/AI-CFDLab](https://saeidbahrami.com/AI-CFDLab)
-* **Classical Numerical CFD Lab:** [saeidbahrami.com/cfd-lab](https://saeidbahrami.com/cfd-lab)
+Both the neural surrogate and classical numerical benchmarks are available as zero-install interactive web tools:
 
----
-
-### Core Credentials
-
-* **Research Engineer (CFD & HPC Workflows)** — Barcelona Supercomputing Center (BSC)
-* **M.Sc. in Fluid Mechanics (CFD)** — Grenoble INP
-* **Inventor** — [US11124953B2 (Anti-leak system for sanitary appliances)](https://patents.google.com/patent/US11124953B2/en)
+* **Neural Operator CFD Lab (FNO-2D):** [saeidbahrami.com/AI-CFDLab](https://saeidbahrami.com/AI-CFDLab)
+* **Classical Numerical CFD Lab (Pyodide):** [saeidbahrami.com/cfd-lab](https://saeidbahrami.com/cfd-lab)
+* **Interactive CFD & SciML Notes:** [saeidbahrami.com/cfd-book](https://saeidbahrami.com/cfd-book)
 
 ---
 
-### Clean & Modular Software Architecture
+### Background & Credentials
 
-To maintain auditability and software engineering rigor, physics generation and operator training are decoupled from cloud inference deployment:
+* **Junior Research Engineer (CFD & HPC Workflows)** — Barcelona Supercomputing Center (BSC), 2024
+* **M.Sc. in Fluid Mechanics & Energetics** — Grenoble INP – ENSE3, France
+* **Inventor** — [US Patent 11,124,953 B2](https://patents.google.com/patent/US11124953B2/en) (Anti-leak system for sanitary appliances)
+
+---
+
+### Software Architecture
+
+To keep numerical experiments maintainable and reproducible, data generation, diagnostics, and model training are decoupled from web inference deployment:
 
 ```text
-Saeid-Bahrami/                        # Profile Anchor & Reproducibility Hub
+[github.com/Saeid-Bahrami/](https://github.com/Saeid-Bahrami/)
+├── SciML-Thermo-Fluid/                 # Numerical Solvers, Diagnostics & FNO Training Pipeline
+│   ├── generate_parametric_cfd.py      # Vectorized 2D Navier-Stokes/energy solver & LHS dataset generator
+│   ├── train_fno.py                    # PyTorch FNO-2D training script & NumPy weight exporter
+│   ├── physics_audit.py                # Continuity and boundary-condition residual diagnostics
+│   ├── lid_driven_cavity_solver.py     # 2D incompressible Lid-Driven Cavity solver (Chorin projection)
+│   └── README.md                       # Governing equations, numerical setup & training documentation
 │
-├── SciML-Thermo-Fluid/               # THE ENGINE: Physics Solver & FNO Training Pipeline
-│   ├── generate_parametric_cfd.py    # Vectorized 2D Boussinesq Navier-Stokes/Energy LHS dataset generator
-│   ├── train_fno.py                  # Leak-free PyTorch FNO-2D training & NumPy weight export
-│   └── README.md                     # Governing equations, numerical methods & SciML documentation
-│
-└── HVAC_Surrogate_Project/           # THE DEPLOYMENT: Live Cloud Inference Microservice
-    ├── app.py                        # Server-side FastAPI REST endpoint for FNO evaluation
-    ├── Dockerfile                    # CPU-optimized container specification
-    ├── requirements.txt              # Reproducible production dependencies
-    ├── weights_real_v2.npz           # Pre-trained lightweight FNO weights (zero-pickle archive)
-    └── README.md                     # Deployment documentation & live inference link
+└── HVAC_Surrogate_Project/             # Cloud Inference Microservice
+    ├── app.py                          # FastAPI REST endpoint for real-time FNO inference
+    ├── Dockerfile                      # CPU-optimized container specification
+    ├── requirements.txt                # Pinned runtime dependencies
+    ├── weights_real_v2.npz             # Compressed NumPy weight archive (pickle-free)
+    └── README.md                       # Deployment setup & live web interface link
 ```
 
-* **Lightweight CPU Inference:** Training is decoupled from deployment. Pre-trained operator weights are exported into compressed NumPy archives (`.npz`) for portable, low-overhead CPU evaluation without specialized accelerators.
-* **Zero-Install Verification:** FastAPI microservices expose the trained surrogate directly to standard web browsers, allowing reviewers and researchers to evaluate parametric flow-thermal responses interactively.
+* **Decoupled CPU Inference:** Training is separated from serving; trained operator weights are exported into compressed, pickle-free NumPy archives (`.npz`) for portable CPU inference without specialized accelerators.
+* **Interactive Browser Evaluation:** The FastAPI backend serves predictions directly to a lightweight web frontend, enabling researchers and engineers to inspect parametric fluid-thermal fields interactively without local installation.
 
 ---
 
@@ -76,7 +79,7 @@ Saeid-Bahrami/                        # Profile Anchor & Reproducibility Hub
 
 <div align="center">
   <p>
-    • <a href="https://saeidbahrami.com"><b>Explore My CFD Portfolio & Lab</b></a>
+    • <a href="https://saeidbahrami.com"><b>Explore My Portfolio & Web Labs</b></a>
     • <a href="mailto:mail@saeidbahrami.com"><b>Email Me</b></a>
   </p>
 </div>

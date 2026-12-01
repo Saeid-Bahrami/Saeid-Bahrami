@@ -50,10 +50,10 @@ To keep numerical experiments maintainable and reproducible, data generation, di
 ```text
 github.com/Saeid-Bahrami/
 ├── SciML-Thermo-Fluid/                 # Numerical Solvers, Diagnostics & FNO Training Pipeline
-│   ├── generate_parametric_cfd.py      # Vectorized 2D Navier-Stokes/energy solver & LHS dataset generator
+│   ├── generate_parametric_cfd.py      # 2D Navier-Stokes/energy solver & LHS generator
 │   ├── train_fno.py                    # PyTorch FNO-2D training script & NumPy weight exporter
 │   ├── physics_audit.py                # Continuity and boundary-condition residual diagnostics
-│   ├── lid_driven_cavity_solver.py     # 2D incompressible Lid-Driven Cavity solver (Chorin projection)
+│   ├── lid_driven_cavity_solver.py     # 2D Lid-Driven Cavity solver (Chorin projection)
 │   └── README.md                       # Governing equations, numerical setup & training documentation
 │
 └── HVAC_Surrogate_Project/             # Cloud Inference Microservice

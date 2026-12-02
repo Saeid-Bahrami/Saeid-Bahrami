@@ -54,6 +54,7 @@ github.com/Saeid-Bahrami/
 │   ├── train_fno.py                    # PyTorch FNO-2D training script & NumPy weight exporter
 │   ├── physics_audit.py                # Continuity and boundary-condition residual diagnostics
 │   ├── lid_driven_cavity_solver.py     # 2D Lid-Driven Cavity solver (Chorin projection)
+│   ├── notebooks/                      # Interactive CFD & SciML Notes Colab notebooks
 │   └── README.md                       # Governing equations, numerical setup & training documentation
 │
 └── HVAC_Surrogate_Project/             # Cloud Inference Microservice
@@ -61,7 +62,7 @@ github.com/Saeid-Bahrami/
     ├── Dockerfile                      # CPU-optimized container specification
     ├── requirements.txt                # Pinned runtime dependencies
     ├── weights_real_v2.npz             # Compressed NumPy weight archive (pickle-free)
-    └── README.md                       # Deployment setup & live web interface link
+    └── README.md                       # Deployment setup & live web interface link                       # Deployment setup & live web interface link
 ```
 
 * **Decoupled CPU Inference:** Training is separated from serving; trained operator weights are exported into compressed, pickle-free NumPy archives (`.npz`) for portable CPU inference without specialized accelerators.

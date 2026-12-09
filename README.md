@@ -17,15 +17,15 @@
   <h3>Scientific Machine Learning (SciML), Neural Operators & Thermo-Fluid Physics</h3>
 </div>
 
-My work sits at the intersection of Computational Fluid Dynamics (CFD) and Scientific Machine Learning (SciML), focusing on neural operator architectures—such as **Fourier Neural Operators (FNO)**—for fast, physics-aware surrogate modeling of coupled fluid-thermal systems.
+My work combines Computational Fluid Dynamics (CFD) and Scientific Machine Learning (SciML). I build neural operators such as **Fourier Neural Operators (FNO)** as fast surrogates for coupled fluid-thermal systems.
 
 <br />
 
 > **The Challenge & The Approach**
 >
-> High-fidelity numerical PDE solvers provide rigorous physical accuracy, yet remain computationally expensive for multi-query parametric sweeps, inverse design, and rapid sensitivity analysis.
+> Numerical PDE solvers are accurate, but they are too slow for multi-query sweeps and inverse design.
 >
-> By pairing a vectorized finite-difference Navier–Stokes/energy solver with a **2D Fourier Neural Operator (FNO)** surrogate, this workflow achieves **orders-of-magnitude faster surrogate inference for coupled fluid-thermal analysis**—predicting steady-state velocity and temperature fields across varying boundary conditions in a lightweight CPU environment.
+> I pair a vectorized finite-difference Navier–Stokes/energy solver with a **2D Fourier Neural Operator (FNO)** surrogate. The trained model predicts steady-state velocity and temperature fields across different boundary conditions **orders of magnitude faster** on standard CPUs.
 
 Both the neural surrogate and classical numerical benchmarks are available as zero-install interactive web tools:
 
@@ -37,15 +37,15 @@ Both the neural surrogate and classical numerical benchmarks are available as ze
 
 ### Background & Credentials
 
-* **Junior Research Engineer (CFD & HPC Workflows)** — Barcelona Supercomputing Center (BSC), 2024
-* **M.Sc. in Fluid Mechanics & Energetics** — Grenoble INP – ENSE3, France
-* **Inventor** — [US Patent 11,124,953 B2](https://patents.google.com/patent/US11124953B2/en) (Anti-leak system for sanitary appliances)
+* **Junior Research Engineer (CFD & HPC Workflows)**, Barcelona Supercomputing Center (BSC), 2024
+* **M.Sc. in Fluid Mechanics & Energetics**, Grenoble INP – ENSE3, France
+* **Inventor**, [US Patent 11,124,953 B2](https://patents.google.com/patent/US11124953B2/en) (Anti-leak system for sanitary appliances)
 
 ---
 
 ### Software Architecture
 
-To keep numerical experiments maintainable and reproducible, data generation, diagnostics, and model training are decoupled from web inference deployment:
+Data generation, diagnostics, and model training run separately from web deployment so experiments stay reproducible:
 
 ```text
 github.com/Saeid-Bahrami/
@@ -65,8 +65,8 @@ github.com/Saeid-Bahrami/
     └── README.md                    # Deployment setup & live web interface link
 ```
 
-* **Decoupled CPU Inference:** Training is separated from serving; trained operator weights are exported into compressed, pickle-free NumPy archives (`.npz`) for portable CPU inference without specialized accelerators.
-* **Interactive Browser Evaluation:** The FastAPI backend serves predictions directly to a lightweight web frontend, enabling researchers and engineers to inspect parametric fluid-thermal fields interactively without local installation.
+* Training runs separately from serving. Exported weights sit in compressed, pickle-free NumPy archives (`.npz`) for CPU inference without GPU hardware.
+* The FastAPI backend sends predictions directly to a browser frontend so users can inspect parametric fluid-thermal fields with no local setup.
 
 ---
 
@@ -75,7 +75,7 @@ github.com/Saeid-Bahrami/
 </div>
 
 <div>
-  <p>My objective is to combine rigorous Computational Fluid Dynamics with Scientific Machine Learning to build reproducible, physically grounded surrogate models for complex thermo-fluid systems. I am open to academic collaborations and research positions.</p>
+  <p>I combine numerical CFD with Scientific Machine Learning to build physics-audited surrogates for thermo-fluid systems. I welcome academic collaborations and research roles.</p>
 </div>
 
 <div align="center">

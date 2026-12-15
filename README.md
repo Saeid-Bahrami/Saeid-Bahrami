@@ -32,7 +32,7 @@ Both the physics-audited neural operator and the verified classical numerical so
 
 * **Neural Operator CFD Lab (FNO-2D):** [saeidbahrami.com/AI-CFDLab](https://saeidbahrami.com/AI-CFDLab)
 * **Classical Numerical CFD Lab (Spectral IMEX-AB3 / Pyodide):** [saeidbahrami.com/cfd-lab](https://saeidbahrami.com/cfd-lab)
-* **Interactive CFD &amp; SciML Notes:** [saeidbahrami.com/cfd-book](https://saeidbahrami.com/cfd-book)
+* **Interactive CFD &amp; SciML Notes:** [saeidbahrami.com/cfd-book](https://saeidbahrami.com/cfd-sciml-notes)
 
 ---
 

@@ -11,7 +11,6 @@
   [![Education - Grenoble INP](https://img.shields.io/badge/M.Sc.-Fluid%20Mechanics%20%7C%20Grenoble%20INP-009A44?style=for-the-badge&logo=education&logoColor=white)](https://www.grenoble-inp.fr)
   [![Patent - US11124953B2](https://img.shields.io/badge/US%20Patent-US11124953B2-D2691E?style=for-the-badge&logo=lighthouse&logoColor=white)](https://patents.google.com/patent/US11124953B2/en)
 
-  <br />
 
   [![Numerical Verification](https://github.com/Saeid-Bahrami/SciML-Thermo-Fluid/actions/workflows/verify.yml/badge.svg)](https://github.com/Saeid-Bahrami/SciML-Thermo-Fluid/actions/workflows/verify.yml)
   [![Neuro-Symbolic Verification CI](https://github.com/Saeid-Bahrami/NeuroSymbolic-Constrained-RL/actions/workflows/verify.yml/badge.svg)](https://github.com/Saeid-Bahrami/NeuroSymbolic-Constrained-RL/actions/workflows/verify.yml)
@@ -19,9 +18,11 @@
 </div>
 
 <div align="center">
-  <h3>Scientific Machine Learning (SciML), Neural Operators & Constraint-Checked RL for Sustainable Energy Systems</h3>
+  <h3>Computational Science, Neural Operators & Constraint-Checked RL for the Green Transition</h3>
 </div>
 
+ <br />
+ 
 My work combines computational fluid dynamics (CFD), scientific machine learning (SciML), and safe sequential decision-making for sustainable thermal-energy systems and the green transition. I develop verified classical PDE baselines alongside **Fourier Neural Operators (FNO)**, **explicit physical residual audits**, and **W3C SHACL constraint-checked reinforcement learning** in pure PyTorch.
 
 <br />
@@ -53,7 +54,7 @@ Interactive web tools (no local installation required):
 Numerical solvers, automated verification tests, physical diagnostics, constrained RL experiments, and cloud inference serving are decoupled across three reproducible, CI-verified repositories:
 
 ```text
-[github.com/Saeid-Bahrami/](https://github.com/Saeid-Bahrami/)
+github.com/Saeid-Bahrami/
 ├── SciML-Thermo-Fluid/                                 # Verified PDE Solvers, Diagnostics & FNO Training
 │   ├── .github/
 │   │   └── workflows/
@@ -101,7 +102,7 @@ Numerical solvers, automated verification tests, physical diagnostics, constrain
 ```
 
 * Offline PDE simulation, CI-verified numerical invariants, and PyTorch model training stay isolated in `SciML-Thermo-Fluid`, exporting weights to a pickle-free NumPy archive (`.npz`).
-* `NeuroSymbolic-Constrained-RL` builds a Brick v1.3 / BOT and W3C SHACL constraint-checked RL layer over the same $3.2\text{ m} \times 3.2\text{ m}$ thermal enclosure, connecting offline to the FNO-2D input schema via `src/fno_bridge.py`.
+* `NeuroSymbolic-Constrained-RL` builds a Brick v1.3 / BOT and W3C SHACL constraint-checked RL layer over the same 3.2 m × 3.2 m thermal enclosure, connecting offline to the FNO-2D input schema via `src/fno_bridge.py`.
 * The companion FastAPI microservice (`HVAC_Surrogate_Project`) caches weights in RAM on startup and returns predicted `(Vx, Vy, T)` fields to the browser frontend for interactive inspection and post-hoc physical residual auditing.
 
 ---
@@ -114,7 +115,6 @@ Numerical solvers, automated verification tests, physical diagnostics, constrain
   <p>I combine verified numerical PDE solvers with physics-audited neural operators and constraint-checked reinforcement learning for sustainable thermal-fluid and energy systems, and I welcome open-science discussions.</p>
   <p>
     • <a href="https://saeidbahrami.com"><b>Explore My Portfolio & Web Labs</b></a>
-      •  
-    <a href="mailto:mail@saeidbahrami.com"><b>Email Me</b></a>
+    • <a href="mailto:mail@saeidbahrami.com"><b>Email Me</b></a>
   </p>
 </div>
